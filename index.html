@@ -3,14 +3,14 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Nesquik Duo — пресеты для SillyTavern под Claude Opus, Sonnet и GPT. Версии пресета, регексы, промпты, стили и расширения.">
-    <title>Nesquik Duo · Пресет для SillyTavern</title>
+    <meta name="description" content="Nesquik Duo — промпты, стили, регексы и расширения для SillyTavern.">
+    <title>Nesquik Duo · Материалы для SillyTavern</title>
     <link rel="icon" type="image/png" href="logo.png">
     <link rel="apple-touch-icon" href="logo.png">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&family=Marmelad&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="css/style.css?v=14">
+    <link rel="stylesheet" href="css/style.css?v=15">
     <!-- Задача 3: маскот первого экрана грузим максимально рано -->
     <link rel="preload" as="image" href="новые картинки на главную стр/IMG_20260715_134318_808.png" fetchpriority="high">
 
@@ -128,7 +128,6 @@
             <span class="logo-text">Nesquik<span class="logo-duo">Duo</span></span>
         </a>
         <nav class="nav-links" id="site-navigation">
-            <a href="#versions">Версии</a>
             <a href="#regex">Регексы</a>
             <a href="#prompts">Промпты</a>
             <a href="#styles">Стили</a>
@@ -152,21 +151,21 @@
     <section id="hero" class="hero">
         <div class="hero-content">
             <span class="hero-badge">
-                пресеты для SillyTavern
+                Материалы для SillyTavern
             </span>
             <h1 class="hero-title">
                 <span class="title-gradient">Nesquik Duo</span>
             </h1>
             <p class="hero-subtitle">
-                Пресеты для Claude Opus, Sonnet и GPT.
+                Промпты и стили для генерации изображений, регексы и расширения для чата.
             </p>
             <div class="hero-buttons">
-                <a href="#version-fresh" class="btn btn-primary">
+                <a href="#prompts" class="btn btn-primary">
                     <svg class="btn-icon heart-icon" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-heart"/></svg>
-                    <span>Скачать последнюю версию</span>
+                    <span>Промпты</span>
                 </a>
-                <a href="#versions" class="btn btn-secondary">
-                    <span>Все версии</span>
+                <a href="#styles" class="btn btn-secondary">
+                    <span>Стили</span>
                 </a>
                 <a href="#regex" class="btn btn-secondary">
                     <span>Регексы</span>
@@ -174,16 +173,8 @@
             </div>
             <div class="hero-stats">
                 <div class="stat">
-                    <span class="stat-value">v3</span>
-                    <span class="stat-label">актуальная версия</span>
-                </div>
-                <div class="stat">
                     <span class="stat-value">7</span>
                     <span class="stat-label">регексов</span>
-                </div>
-                <div class="stat">
-                    <span class="stat-value">7</span>
-                    <span class="stat-label">пресетов</span>
                 </div>
             </div>
         </div>
@@ -202,190 +193,6 @@
         </div>
     </section>
 
-    <!-- ВЕРСИИ -->
-    <section id="versions" class="section section-alt">
-        <div class="section-header">
-            <span class="section-tag">
-                <svg class="i-inline" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-heart"/></svg>
-                versions
-            </span>
-            <h2>Версии пресета</h2>
-            <p>Выбирай нужный вариант и скачивай файл одним кликом.</p>
-        </div>
-
-        <div id="version-cards" class="version-cards">
-
-            <!-- Карточка свежего релиза 3 — самая новая, идёт первой -->
-            <article id="version-fresh" class="version-card-new version-card-fresh">
-                <div class="version-badge badge-fresh">
-                    <svg class="i-inline" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-heart"/></svg>
-                    fresh
-                </div>
-                <h3>Несквик дуо 3 (!)</h3>
-                <p class="version-desc">Самый свежий релиз пресета для Claude Opus 5.</p>
-
-                <div class="version-variants">
-                    <div class="variant">
-                        <div class="variant-head">
-                            <span class="variant-tag tag-latest">latest</span>
-                            <span class="variant-title">v3 · Opus 5</span>
-                        </div>
-                        <div class="variant-actions">
-                            <a href="assets/downloads/Несквик дуо 3 (!).json" class="btn btn-small btn-primary" download>
-                                <span>Скачать</span>
-                                <svg class="btn-icon" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-down"/></svg>
-                            </a>
-                        </div>
-                    </div>
-                </div>
-            </article>
-
-            <!-- Карточка GPT -->
-            <article id="version-gpt" class="version-card-new version-card-gpt">
-                <div class="version-badge badge-gpt">
-                    <svg class="i-inline" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-sparkle"/></svg>
-                    GPT
-                </div>
-                <h3>Несквик дуо gpt v 1</h3>
-                <p class="version-desc">Отдельный пресет для GPT. Лучше всего подходит для GPT 5.6 Sol.</p>
-
-                <div class="version-variants">
-                    <div class="variant">
-                        <div class="variant-head">
-                            <span class="variant-tag tag-latest">latest</span>
-                            <span class="variant-title">v1 · GPT 5.6 Sol</span>
-                        </div>
-                        <div class="variant-actions">
-                            <a href="assets/downloads/Несквик дуо gpt v 1.json" class="btn btn-small btn-primary" download>
-                                <span>Скачать</span>
-                                <svg class="btn-icon" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-down"/></svg>
-                            </a>
-                        </div>
-                    </div>
-                </div>
-            </article>
-
-            <!-- Карточка Sonnet -->
-            <article class="version-card-new">
-                <div class="version-badge badge-blue">
-                    <svg class="i-inline" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-star"/></svg>
-                    Claude Sonnet
-                </div>
-                <h3>Nesquik Duo · Sonnet</h3>
-                <p class="version-desc">Отдельный пресет, заточенный под Claude Sonnet 4.6</p>
-
-                <div class="version-variants">
-                    <div class="variant">
-                        <div class="variant-head">
-                            <span class="variant-tag tag-latest">latest</span>
-                            <span class="variant-title">Sonnet 4.6</span>
-                        </div>
-                        <div class="variant-actions">
-                            <a href="assets/downloads/Несквик дуо соннет.json" class="btn btn-small btn-primary" download>
-                                <span>Скачать</span>
-                                <svg class="btn-icon" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-down"/></svg>
-                            </a>
-                            <a href="https://teletype.in/@babachikulya/DQZnK5zWqURgdx" class="btn btn-small btn-ghost" target="_blank" rel="noopener">
-                                <span>Гайд</span>
-                                <svg class="btn-icon" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-external"/></svg>
-                            </a>
-                        </div>
-                    </div>
-                </div>
-            </article>
-
-            <!-- Карточка Opus (прошлые версии на 4.6) -->
-            <article class="version-card-new">
-                <div class="version-badge">
-                    <svg class="i-inline" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-sparkle"/></svg>
-                    Claude Opus
-                </div>
-                <h3>Nesquik Duo · Opus</h3>
-                <p class="version-desc">Прошлые версии пресета для Claude Opus 4.6</p>
-
-                <div class="version-variants">
-                    <!-- v2.5+ -->
-                    <div class="variant">
-                        <div class="variant-head">
-                            <span class="variant-title">v2.5+ · Opus</span>
-                        </div>
-                        <div class="variant-actions">
-                            <a href="assets/downloads/Несквик дуо v2.5+.json" class="btn btn-small btn-primary" download>
-                                <span>Скачать</span>
-                                <svg class="btn-icon" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-down"/></svg>
-                            </a>
-                            <a href="https://teletype.in/@babachikulya/iZGqDjpmvc5213" class="btn btn-small btn-ghost" target="_blank" rel="noopener">
-                                <span>Гайд</span>
-                                <svg class="btn-icon" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-external"/></svg>
-                            </a>
-                        </div>
-                    </div>
-
-                    <!-- v2.5 -->
-                    <div class="variant">
-                        <div class="variant-head">
-                            <span class="variant-title">v2.5 · Opus</span>
-                        </div>
-                        <div class="variant-actions">
-                            <a href="assets/downloads/Несквик дуо v2.5.json" class="btn btn-small btn-primary" download>
-                                <span>Скачать</span>
-                                <svg class="btn-icon" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-down"/></svg>
-                            </a>
-                            <a href="https://teletype.in/@babachikulya/iZGqDjpmvc5213" class="btn btn-small btn-ghost" target="_blank" rel="noopener">
-                                <span>Гайд</span>
-                                <svg class="btn-icon" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-external"/></svg>
-                            </a>
-                        </div>
-                    </div>
-
-                    <!-- v2 -->
-                    <div class="variant">
-                        <div class="variant-head">
-                            <span class="variant-title">v2 · Opus 4.6</span>
-                        </div>
-                        <div class="variant-actions">
-                            <a href="assets/downloads/Несквик дуо v.2.json" class="btn btn-small btn-primary" download>
-                                <span>Скачать</span>
-                                <svg class="btn-icon" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-down"/></svg>
-                            </a>
-                            <a href="https://teletype.in/@babachikulya/DQZnK5zWqURgdx" class="btn btn-small btn-ghost" target="_blank" rel="noopener">
-                                <span>Гайд</span>
-                                <svg class="btn-icon" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-external"/></svg>
-                            </a>
-                        </div>
-                    </div>
-
-                    <!-- v1 -->
-                    <div class="variant">
-                        <div class="variant-head">
-                            <span class="variant-title">v1 · Opus 4.6</span>
-                        </div>
-                        <div class="variant-actions">
-                            <a href="assets/downloads/Несквик дуо.json" class="btn btn-small btn-primary" download>
-                                <span>Скачать</span>
-                                <svg class="btn-icon" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-down"/></svg>
-                            </a>
-                            <a href="https://teletype.in/@babachikulya/DQZnK5zWqURgdx" class="btn btn-small btn-ghost" target="_blank" rel="noopener">
-                                <span>Гайд</span>
-                                <svg class="btn-icon" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-external"/></svg>
-                            </a>
-                        </div>
-                    </div>
-                </div>
-            </article>
-
-        </div>
-
-        <div class="image-presets-block">
-            <h3 class="subsection-title image-presets-title">
-                <svg class="i-inline" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-image"/></svg>
-                Пресеты для генерации изображений
-            </h3>
-            <p class="image-presets-note">Отдельный тип пресетов для генерации изображений.</p>
-            <div id="image-presets-grid" class="image-presets-grid" aria-live="polite"></div>
-        </div>
-    </section>
-
     <!-- РЕГЕКСЫ -->
     <section id="regex" class="section">
         <div class="section-header">
@@ -394,7 +201,7 @@
                 regex
             </span>
             <h2>Регулярные выражения</h2>
-            <p>Готовые регексы под пресет: одни делают чат красивым, другие чистят промпт от лишнего, чтобы не тратить токены. Скачивай и импортируй в SillyTavern через <code>Extensions → Regex → Import</code>.</p>
+            <p>Одни регексы оформляют сообщения в чате, другие убирают лишнее из промпта, чтобы сэкономить токены. Скачивай и импортируй в SillyTavern через <code>Extensions → Regex → Import</code>.</p>
         </div>
 
         <div class="code-grid">
@@ -1300,7 +1107,7 @@ NEGATIVE (append verbatim): "color, painted or airbrushed rendering, smooth gray
                     <svg class="extension-icon" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-script"/></svg>
                     <h3>Char Prompt Toggles</h3>
                 </div>
-                <p class="extension-desc">Персональные переключатели промптов для каждого персонажа: включай и выключай нужные блоки на лету, не перелопачивая весь пресет.</p>
+                <p class="extension-desc">Включай и выключай блоки промпта отдельно для каждого персонажа.</p>
                 <div class="extension-actions">
                     <a href="https://github.com/Nufahi/char-prompt-toggles" class="btn btn-small btn-ghost" target="_blank" rel="noopener">
                         <svg class="btn-icon" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-github"/></svg>
@@ -1510,7 +1317,7 @@ NEGATIVE (append verbatim): "color, painted or airbrushed rendering, smooth gray
                         <span class="credit-note">за то, что мы никогда не попадем в рай</span>
                     </div>
                     <div class="credit">
-                        <span class="credit-name">все-все, кто использует пресет</span>
+                        <span class="credit-name">все-все, кто пользуется материалами сайта</span>
                         <span class="credit-note">за то, что вы есть ♡</span>
                     </div>
                     <p class="credits-heading credits-end">· конец ·</p>
@@ -1527,11 +1334,10 @@ NEGATIVE (append verbatim): "color, painted or airbrushed rendering, smooth gray
                     <svg class="logo-icon" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-sparkle"/></svg>
                     <span class="logo-text">Nesquik<span class="logo-duo">Duo</span></span>
                 </div>
-                <p class="footer-tagline">Пресеты для SillyTavern под Claude Opus, Sonnet и GPT</p>
+                <p class="footer-tagline">Материалы для SillyTavern</p>
             </div>
             <div class="footer-links">
                 <h4>Навигация</h4>
-                <a href="#versions">Версии</a>
                 <a href="#regex">Регексы</a>
                 <a href="#prompts">Промпты</a>
                 <a href="#styles">Стили</a>
@@ -1541,7 +1347,6 @@ NEGATIVE (append verbatim): "color, painted or airbrushed rendering, smooth gray
             <div class="footer-links">
                 <h4>Ссылки</h4>
                 <a href="https://github.com/Nufahi" target="_blank" rel="noopener">GitHub</a>
-                <a href="https://teletype.in/@babachikulya/DQZnK5zWqURgdx" target="_blank" rel="noopener">Гайд · Teletype</a>
             </div>
         </div>
         <div class="footer-bottom">
@@ -1557,7 +1362,6 @@ NEGATIVE (append verbatim): "color, painted or airbrushed rendering, smooth gray
         <span class="toast-text">Скопировано!</span>
     </div>
 
-    <script src="js/image-presets.js?v=1"></script>
-    <script src="js/main.js?v=10"></script>
+    <script src="js/main.js?v=11"></script>
 </body>
 </html>

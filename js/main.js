@@ -9,32 +9,15 @@
 
     /* ---------- Переключатель языка интерфейса ---------- */
     const translations = new Map(Object.entries({
-        'Версии': 'Versions',
         'Регексы': 'Regex',
         'Промпты': 'Prompts',
         'Стили': 'Styles',
         'Расширения': 'Extensions',
-        'пресеты для SillyTavern': 'presets for SillyTavern',
-        'Пресеты для Claude Opus, Sonnet и GPT.': 'Presets for Claude Opus, Sonnet, and GPT.',
-        'Скачать последнюю версию': 'Download latest version',
-        'Все версии': 'All versions',
-        'актуальная версия': 'current version',
         'регексов': 'regex scripts',
-        'пресетов': 'presets',
-        'Версии пресета': 'Preset versions',
-        'Выбирай нужный вариант и скачивай файл одним кликом.': 'Choose the version you need and download it in one click.',
-        'Несквик дуо 3 (!)': 'Nesquik Duo 3 (!)',
-        'Самый свежий релиз пресета для Claude Opus 5.': 'The latest preset release for Claude Opus 5.',
-        'Несквик дуо gpt v 1': 'Nesquik Duo GPT v1',
-        'Отдельный пресет для GPT. Лучше всего подходит для GPT 5.6 Sol.': 'A dedicated preset for GPT. Best suited for GPT 5.6 Sol.',
-        'Отдельный пресет, заточенный под Claude Sonnet 4.6': 'A dedicated preset optimized for Claude Sonnet 4.6',
-        'Прошлые версии пресета для Claude Opus 4.6': 'Previous preset versions for Claude Opus 4.6',
         'Скачать': 'Download',
         'Гайд': 'Guide',
-        'Пресеты для генерации изображений': 'Image generation presets',
-        'Отдельный тип пресетов для генерации изображений.': 'A separate preset type for image generation.',
         'Регулярные выражения': 'Regular expressions',
-        'Готовые регексы под пресет: одни делают чат красивым, другие чистят промпт от лишнего, чтобы не тратить токены. Скачивай и импортируй в SillyTavern через': 'Ready-made regex scripts for the preset: some improve the chat layout, while others clean unnecessary content from prompts to save tokens. Download and import them into SillyTavern via',
+        'Одни регексы оформляют сообщения в чате, другие убирают лишнее из промпта, чтобы сэкономить токены. Скачивай и импортируй в SillyTavern через': 'Some regex scripts format chat messages; others trim prompts to save tokens. Download and import them into SillyTavern via',
         'Сообщения': 'Messages',
         'Рамочка': 'Image frame',
         'Сдираем весь HTML': 'Strip all HTML',
@@ -75,7 +58,7 @@
         'Помощник по темам: помогает настраивать внешний вид SillyTavern без копания в CSS. Меняешь цвета и элементы — сразу видишь результат.': 'A theme assistant that lets you customize SillyTavern without digging through CSS. Change colors and elements and see the result instantly.',
         'Удобное управление лорбуками: быстрый доступ к записям, понятная структура и меньше кликов, когда лорбуков стало слишком много.': 'Convenient lorebook management with quick entry access, a clear structure, and fewer clicks when your collection grows.',
         'Инспектор элементов прямо внутри SillyTavern: кликаешь по любому элементу интерфейса — видишь его CSS-классы. Незаменим, когда пишешь свою тему.': 'An element inspector inside SillyTavern. Click any interface element to see its CSS classes, ideal for creating themes.',
-        'Персональные переключатели промптов для каждого персонажа: включай и выключай нужные блоки на лету, не перелопачивая весь пресет.': 'Per-character prompt toggles that let you enable or disable blocks on the fly without editing the entire preset.',
+        'Включай и выключай блоки промпта отдельно для каждого персонажа.': 'Toggle prompt blocks separately for each character.',
         'Менеджер хранилища изображений SillyTavern: показывает папки и занимаемое место, поддерживает поиск, просмотр, массовую очистку и корзину. Интерфейс адаптирован для мобильных устройств.': 'A SillyTavern image storage manager with folder sizes, search, previews, bulk cleanup, trash, and a mobile-friendly interface.',
         'Менеджер уведомлений SillyTavern: фильтрует toast-сообщения по тексту, регулярному выражению и типу, ведёт журнал и позволяет настраивать положение, размер, длительность и оформление уведомлений.': 'A SillyTavern notification manager that filters toasts by text, regex, and type, keeps a log, and customizes their position, size, duration, and appearance.',
         'Сканер расширений: подсвечивает подозрительные участки кода и помогает находить данные, оставшиеся после удаления расширений. Перед очисткой сохраняет резервную копию.': 'An extension scanner that highlights suspicious code patterns and helps find data left behind by removed extensions. Saves a backup before cleanup.',
@@ -94,10 +77,12 @@
         'за любовь к первому пову и диско опусу!': 'for loving first-person POV and disco Opus!',
         'чатик SISTAVERN': 'SISTAVERN chat',
         'за то, что мы никогда не попадем в рай': 'for ensuring we will never get into heaven',
-        'все-все, кто использует пресет': 'everyone who uses the preset',
+        'все-все, кто пользуется материалами сайта': 'everyone who uses the resources on this site',
         'за то, что вы есть ♡': 'for being here ♡',
         '· конец ·': '· the end ·',
-        'Пресеты для SillyTavern под Claude Opus, Sonnet и GPT': 'SillyTavern presets for Claude Opus, Sonnet, and GPT',
+        'Материалы для SillyTavern': 'Resources for SillyTavern',
+        'Промпты и стили для генерации изображений, регексы и расширения для чата.': 'Prompts and styles for image generation, plus regex scripts and extensions for chat.',
+        'Nesquik Duo — промпты, стили, регексы и расширения для SillyTavern.': 'Nesquik Duo — prompts, styles, regex scripts, and extensions for SillyTavern.',
         'Навигация': 'Navigation',
         'Ссылки': 'Links',
         'Благодарности': 'Credits',
@@ -110,9 +95,6 @@
     const translatableAttributes = ['aria-label', 'title', 'alt', 'content'];
     const translateAttribute = (value) => {
         if (translations.has(value)) return translations.get(value);
-        if (value.startsWith('Nesquik Duo — пресеты для SillyTavern')) {
-            return 'Nesquik Duo presets for SillyTavern, Claude Opus, Sonnet, and GPT. Preset versions, regex scripts, prompts, styles, and extensions.';
-        }
         return value
             .replace('Переключить тему', 'Toggle theme')
             .replace('Меню', 'Menu')
@@ -130,7 +112,7 @@
         const isEnglish = language === 'en';
         document.documentElement.lang = isEnglish ? 'en' : 'ru';
         document.documentElement.dataset.lang = isEnglish ? 'en' : 'ru';
-        document.title = isEnglish ? 'Nesquik Duo · Preset for SillyTavern' : 'Nesquik Duo · Пресет для SillyTavern';
+        document.title = isEnglish ? 'Nesquik Duo · Resources for SillyTavern' : 'Nesquik Duo · Материалы для SillyTavern';
 
         const walker = document.createTreeWalker(document.body, NodeFilter.SHOW_TEXT, {
             acceptNode(node) {
@@ -171,72 +153,6 @@
         applyLanguage(next);
         updateThemeToggle();
     });
-
-    /* ---------- Отдельная категория пресетов для изображений ---------- */
-    const imagePresetsGrid = document.getElementById('image-presets-grid');
-    const imagePresets = Array.isArray(window.NESQUIK_IMAGE_PRESETS)
-        ? window.NESQUIK_IMAGE_PRESETS.filter(preset => preset?.type === 'image-preset')
-        : [];
-
-    if (imagePresetsGrid) {
-        imagePresets.forEach(preset => {
-            const card = document.createElement('article');
-            card.className = 'version-card-new image-preset-card';
-
-            const body = document.createElement('div');
-            body.className = 'image-preset-body';
-            const badge = document.createElement('div');
-            badge.className = 'version-badge badge-blue';
-            badge.textContent = t('Генерация изображений', 'Image generation');
-            originalText.set(badge.firstChild, 'Генерация изображений');
-            const title = document.createElement('h3');
-            title.textContent = preset.title;
-            const description = document.createElement('p');
-            description.className = 'image-preset-description';
-            description.textContent = currentLanguage() === 'en' && preset.descriptionEn ? preset.descriptionEn : preset.description;
-            originalText.set(description.firstChild, preset.description);
-            if (preset.descriptionEn) translations.set(preset.description, preset.descriptionEn);
-            body.append(badge, title, description);
-
-            const metaValues = [preset.model, preset.version].filter(Boolean);
-            if (metaValues.length) {
-                const meta = document.createElement('div');
-                meta.className = 'image-preset-meta';
-                metaValues.forEach(value => {
-                    const item = document.createElement('span');
-                    item.textContent = value;
-                    meta.appendChild(item);
-                });
-                body.appendChild(meta);
-            }
-
-            if (Array.isArray(preset.tags) && preset.tags.length) {
-                const tags = document.createElement('div');
-                tags.className = 'image-preset-tags';
-                preset.tags.forEach(value => {
-                    const tag = document.createElement('span');
-                    tag.textContent = value === 'Изображения' ? t('Изображения', 'Images') : value;
-                    originalText.set(tag.firstChild, value);
-                    if (value === 'Изображения') translations.set(value, 'Images');
-                    tags.appendChild(tag);
-                });
-                body.appendChild(tags);
-            }
-
-            if (preset.downloadUrl) {
-                const download = document.createElement('a');
-                download.className = 'btn btn-primary btn-small';
-                download.href = preset.downloadUrl;
-                download.download = '';
-                download.innerHTML = `<span>${t('Скачать', 'Download')}</span><svg class="btn-icon" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-down"/></svg>`;
-                originalText.set(download.querySelector('span').firstChild, 'Скачать');
-                body.appendChild(download);
-            }
-
-            card.appendChild(body);
-            imagePresetsGrid.appendChild(card);
-        });
-    }
 
     /* ---------- Переключатель темы (светлая/тёмная) ---------- */
     const themeToggle = document.querySelector('.theme-toggle');
@@ -411,7 +327,7 @@
 
     /* ---------- Reveal-анимация при прокрутке ---------- */
     const revealTargets = document.querySelectorAll(
-        '.version-card-new, .code-card, .prompt-card, .style-card, .script-card, .guide-step, .extension-card, .download-card, .install-guide, .info-panel, .section-header, .credits-screen, .regex-hint'
+        '.code-card, .prompt-card, .style-card, .script-card, .guide-step, .extension-card, .download-card, .install-guide, .info-panel, .section-header, .credits-screen, .regex-hint'
     );
 
     revealTargets.forEach(el => el.classList.add('reveal'));
@@ -659,5 +575,4 @@
     });
 
     console.log('%cNesquik Duo ♡', 'color: #9D315F; font-size: 18px; font-weight: bold;');
-    console.log('%cПресет загружен с любовью ✦', 'color: #D85F91; font-size: 12px;');
 })();
