@@ -9,37 +9,11 @@
 
     /* ---------- Переключатель языка интерфейса ---------- */
     const translations = new Map(Object.entries({
-        'Регексы': 'Regex',
         'Промпты': 'Prompts',
         'Стили': 'Styles',
         'Расширения': 'Extensions',
-        'регексов': 'regex scripts',
         'Скачать': 'Download',
         'Гайд': 'Guide',
-        'Регулярные выражения': 'Regular expressions',
-        'Одни регексы оформляют сообщения в чате, другие убирают лишнее из промпта, чтобы сэкономить токены. Скачивай и импортируй в SillyTavern через': 'Some regex scripts format chat messages; others trim prompts to save tokens. Download and import them into SillyTavern via',
-        'Сообщения': 'Messages',
-        'Рамочка': 'Image frame',
-        'Сдираем весь HTML': 'Strip all HTML',
-        'Удали думалку': 'Remove thinking blocks',
-        'Удалить инфоблок': 'Remove infoblock',
-        'Чистим камтинки': 'Clean image containers',
-        'отображение': 'display',
-        'промпт': 'prompt',
-        'Превращает переписку в чате в настоящие пузырьки мессенджера: имя контакта, входящие и исходящие сообщения. Пиши в формате': 'Turns chat messages into messenger-style bubbles with contact names and incoming and outgoing messages. Use the format',
-        'остальное регекс сделает сам.': 'and the regex will handle the rest.',
-        '— остальное регекс сделает сам.': 'and the regex will handle the rest.',
-        'Оборачивает сгенерированные картинки в аккуратную рамку, которая подстраивается под цвета твоей темы SillyTavern. Картинки перестают выглядеть «вставленными» и становятся частью чата.': 'Wraps generated images in a neat frame that adapts to your SillyTavern theme colors, making images feel like part of the chat.',
-        'Полностью вычищает HTML-теги из текста перед отправкой модели. Claude видит чистую прозу вместо разметки — меньше токенов, меньше шансов, что модель начнёт подражать тегам.': 'Removes all HTML tags before text is sent to the model. Claude sees clean prose instead of markup, saving tokens and reducing tag imitation.',
-        'Срезает блоки размышлений': 'Removes',
-        'из истории перед отправкой. Claude не перечитывает свои старые мысли, а контекст остаётся лёгким.': 'blocks from history before sending. Claude does not reread its old reasoning, keeping the context lighter.',
-        'Вырезает блоки': 'Removes',
-        'из старых сообщений, отправляемых модели. На экране инфоблоки остаются, а в промпт не попадают.': 'blocks from old messages sent to the model. Infoblocks remain visible on screen but are excluded from the prompt.',
-        'Удаляет из промпта контейнеры со сгенерированными картинками. Картинки видишь только ты — модель получает чистый текст без мусорной обвязки.': 'Removes generated-image containers from prompts. You still see the images while the model receives clean text.',
-        'скачать JSON': 'download JSON',
-        'Метка': 'The',
-        '— регекс чистит текст перед отправкой модели, метка': 'label means the regex cleans text before it is sent to the model; the',
-        '— красиво оформляет сообщения на экране.': 'label means it formats on-screen messages.',
         'Для картинок. Жми на кнопку — текст скопируется в буфер, останется только вставить.': 'For images. Click the button to copy the text, then simply paste it.',
         'Картинки': 'Images',
         'Картинки шорт': 'Short images',
@@ -81,8 +55,8 @@
         'за то, что вы есть ♡': 'for being here ♡',
         '· конец ·': '· the end ·',
         'Материалы для SillyTavern': 'Resources for SillyTavern',
-        'Промпты и стили для генерации изображений, регексы и расширения для чата.': 'Prompts and styles for image generation, plus regex scripts and extensions for chat.',
-        'Nesquik Duo — промпты, стили, регексы и расширения для SillyTavern.': 'Nesquik Duo — prompts, styles, regex scripts, and extensions for SillyTavern.',
+        'Промпты и стили для генерации изображений, а также расширения для чата.': 'Prompts and styles for image generation, plus extensions for chat.',
+        'Nesquik Duo — промпты, стили и расширения для SillyTavern.': 'Nesquik Duo — prompts, styles, and extensions for SillyTavern.',
         'Навигация': 'Navigation',
         'Ссылки': 'Links',
         'Благодарности': 'Credits',
@@ -327,7 +301,7 @@
 
     /* ---------- Reveal-анимация при прокрутке ---------- */
     const revealTargets = document.querySelectorAll(
-        '.code-card, .prompt-card, .style-card, .script-card, .guide-step, .extension-card, .download-card, .install-guide, .info-panel, .section-header, .credits-screen, .regex-hint'
+        '.prompt-card, .style-card, .script-card, .guide-step, .extension-card, .download-card, .install-guide, .info-panel, .section-header, .credits-screen'
     );
 
     revealTargets.forEach(el => el.classList.add('reveal'));

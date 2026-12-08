@@ -3,14 +3,14 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Nesquik Duo — промпты, стили, регексы и расширения для SillyTavern.">
+    <meta name="description" content="Nesquik Duo — промпты, стили и расширения для SillyTavern.">
     <title>Nesquik Duo · Материалы для SillyTavern</title>
     <link rel="icon" type="image/png" href="logo.png">
     <link rel="apple-touch-icon" href="logo.png">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&family=Marmelad&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="css/style.css?v=15">
+    <link rel="stylesheet" href="css/style.css?v=16">
     <!-- Задача 3: маскот первого экрана грузим максимально рано -->
     <link rel="preload" as="image" href="новые картинки на главную стр/IMG_20260715_134318_808.png" fetchpriority="high">
 
@@ -57,7 +57,7 @@
             <symbol id="i-palette" viewBox="0 0 24 24">
                 <path fill="currentColor" d="M12 3C7 3 3 7 3 12c0 4.4 3.3 8 7.5 8 1.4 0 2.5-1.1 2.5-2.5 0-.7-.3-1.3-.7-1.7-.4-.4-.7-1-.7-1.6 0-1.2 1-2.2 2.2-2.2H16c2.8 0 5-2.2 5-5 0-3.3-4-5-9-5zm-4.5 9a1.5 1.5 0 110-3 1.5 1.5 0 010 3zm3-4a1.5 1.5 0 110-3 1.5 1.5 0 010 3zm4.5 0a1.5 1.5 0 110-3 1.5 1.5 0 010 3zm4 4a1.5 1.5 0 110-3 1.5 1.5 0 010 3z"/>
             </symbol>
-            <!-- Код / регекс -->
+            <!-- Код -->
             <symbol id="i-code" viewBox="0 0 24 24">
                 <path fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" d="M8 6L2 12l6 6M16 6l6 6-6 6M14 4l-4 16"/>
             </symbol>
@@ -128,7 +128,6 @@
             <span class="logo-text">Nesquik<span class="logo-duo">Duo</span></span>
         </a>
         <nav class="nav-links" id="site-navigation">
-            <a href="#regex">Регексы</a>
             <a href="#prompts">Промпты</a>
             <a href="#styles">Стили</a>
             <a href="#extensions">Расширения</a>
@@ -157,7 +156,7 @@
                 <span class="title-gradient">Nesquik Duo</span>
             </h1>
             <p class="hero-subtitle">
-                Промпты и стили для генерации изображений, регексы и расширения для чата.
+                Промпты и стили для генерации изображений, а также расширения для чата.
             </p>
             <div class="hero-buttons">
                 <a href="#prompts" class="btn btn-primary">
@@ -167,15 +166,9 @@
                 <a href="#styles" class="btn btn-secondary">
                     <span>Стили</span>
                 </a>
-                <a href="#regex" class="btn btn-secondary">
-                    <span>Регексы</span>
+                <a href="#extensions" class="btn btn-secondary">
+                    <span>Расширения</span>
                 </a>
-            </div>
-            <div class="hero-stats">
-                <div class="stat">
-                    <span class="stat-value">7</span>
-                    <span class="stat-label">регексов</span>
-                </div>
             </div>
         </div>
         <div class="hero-visual">
@@ -192,101 +185,6 @@
             </div>
         </div>
     </section>
-
-    <!-- РЕГЕКСЫ -->
-    <section id="regex" class="section">
-        <div class="section-header">
-            <span class="section-tag">
-                <svg class="i-inline" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-code"/></svg>
-                regex
-            </span>
-            <h2>Регулярные выражения</h2>
-            <p>Одни регексы оформляют сообщения в чате, другие убирают лишнее из промпта, чтобы сэкономить токены. Скачивай и импортируй в SillyTavern через <code>Extensions → Regex → Import</code>.</p>
-        </div>
-
-        <div class="code-grid">
-
-            <article class="code-card">
-                <header class="code-card-header">
-                    <h3>Сообщения</h3>
-                    <span class="code-tag tag-display">отображение</span>
-                </header>
-                <p class="code-desc">Превращает переписку в чате в настоящие пузырьки мессенджера: имя контакта, входящие и исходящие сообщения. Пиши в формате <code>Имя</code> + <code>(in)</code>/<code>(out)</code> — остальное регекс сделает сам.</p>
-                <a href="assets/downloads/regex-сообщения.json" class="code-download" download>
-                    <svg class="i-inline" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-down"/></svg>
-                    скачать JSON
-                </a>
-            </article>
-
-            <article class="code-card">
-                <header class="code-card-header">
-                    <h3>Рамочка</h3>
-                    <span class="code-tag tag-display">отображение</span>
-                </header>
-                <p class="code-desc">Оборачивает сгенерированные картинки в аккуратную рамку, которая подстраивается под цвета твоей темы SillyTavern. Картинки перестают выглядеть «вставленными» и становятся частью чата.</p>
-                <a href="assets/downloads/regex-рамочка.json" class="code-download" download>
-                    <svg class="i-inline" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-down"/></svg>
-                    скачать JSON
-                </a>
-            </article>
-
-            <article class="code-card">
-                <header class="code-card-header">
-                    <h3>Сдираем весь HTML</h3>
-                    <span class="code-tag tag-prompt">промпт</span>
-                </header>
-                <p class="code-desc">Полностью вычищает HTML-теги из текста перед отправкой модели. Claude видит чистую прозу вместо разметки — меньше токенов, меньше шансов, что модель начнёт подражать тегам.</p>
-                <a href="assets/downloads/regex-сдираем_весь_html.json" class="code-download" download>
-                    <svg class="i-inline" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-down"/></svg>
-                    скачать JSON
-                </a>
-            </article>
-
-            <article class="code-card">
-                <header class="code-card-header">
-                    <h3>Удали думалку</h3>
-                    <span class="code-tag tag-prompt">промпт</span>
-                </header>
-                <p class="code-desc">Срезает блоки размышлений <code>&lt;think&gt;</code> из истории перед отправкой. Claude не перечитывает свои старые мысли, а контекст остаётся лёгким.</p>
-                <a href="assets/downloads/regex-удали_думалку.json" class="code-download" download>
-                    <svg class="i-inline" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-down"/></svg>
-                    скачать JSON
-                </a>
-            </article>
-
-            <article class="code-card">
-                <header class="code-card-header">
-                    <h3>Удалить инфоблок</h3>
-                    <span class="code-tag tag-prompt">промпт</span>
-                </header>
-                <p class="code-desc">Вырезает блоки <code>&lt;infoblock&gt;</code> из старых сообщений, отправляемых модели. На экране инфоблоки остаются, а в промпт не попадают.</p>
-                <a href="assets/downloads/regex-удалить_инфоблок.json" class="code-download" download>
-                    <svg class="i-inline" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-down"/></svg>
-                    скачать JSON
-                </a>
-            </article>
-
-            <article class="code-card">
-                <header class="code-card-header">
-                    <h3>Чистим камтинки</h3>
-                    <span class="code-tag tag-prompt">промпт</span>
-                </header>
-                <p class="code-desc">Удаляет из промпта контейнеры со сгенерированными картинками. Картинки видишь только ты — модель получает чистый текст без мусорной обвязки.</p>
-                <a href="assets/downloads/regex-чистим_камтинки.json" class="code-download" download>
-                    <svg class="i-inline" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-down"/></svg>
-                    скачать JSON
-                </a>
-            </article>
-
-        </div>
-
-        <p class="regex-hint">
-            <svg class="i-inline" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-sparkle"/></svg>
-            Метка <strong>промпт</strong> — регекс чистит текст перед отправкой модели, метка <strong>отображение</strong> — красиво оформляет сообщения на экране.
-        </p>
-    </section>
-
-
 
     <!-- ПРОМПТЫ -->
     <section id="prompts" class="section section-alt">
@@ -1338,7 +1236,6 @@ NEGATIVE (append verbatim): "color, painted or airbrushed rendering, smooth gray
             </div>
             <div class="footer-links">
                 <h4>Навигация</h4>
-                <a href="#regex">Регексы</a>
                 <a href="#prompts">Промпты</a>
                 <a href="#styles">Стили</a>
                 <a href="#extensions">Расширения</a>
@@ -1362,6 +1259,6 @@ NEGATIVE (append verbatim): "color, painted or airbrushed rendering, smooth gray
         <span class="toast-text">Скопировано!</span>
     </div>
 
-    <script src="js/main.js?v=11"></script>
+    <script src="js/main.js?v=12"></script>
 </body>
 </html>
